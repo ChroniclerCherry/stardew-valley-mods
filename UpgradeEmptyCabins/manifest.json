@@ -1,10 +1,10 @@
-﻿{
+{
     "Name": "Upgrade Empty Cabins",
-    "Author": "Cherry",
-    "Version": "%ProjectVersion%",
-    "Description": "Lets you upgrade empty cabins and remove seed boxes",
+    "Author": "Cherry (original), modified by Scherazade",
+    "Version": "1.3.1-timed.1",
+    "Description": "Cabin upgrades take 3 days, like the vanilla house upgrade. Fixes the cellar door of level-3 cabins.",
     "UniqueID": "Cherry.UpgradeEmptyCabins",
     "EntryDll": "UpgradeEmptyCabins.dll",
     "MinimumApiVersion": "4.1.10",
-    "UpdateKeys": [ "Nexus:5253" ]
+	"UpdateKeys": [ "Nexus:5253" ]
 }

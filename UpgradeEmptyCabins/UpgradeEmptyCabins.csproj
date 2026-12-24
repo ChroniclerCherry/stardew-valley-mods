@@ -1,12 +1,15 @@
-﻿<Project Sdk="Microsoft.NET.Sdk">
+<Project Sdk="Microsoft.NET.Sdk">
   <PropertyGroup>
-    <Version>1.3.1</Version>
-
+    <TargetFramework>net6.0</TargetFramework>
+    <AssemblyName>UpgradeEmptyCabins</AssemblyName>
+    <RootNamespace>UpgradeEmptyCabins</RootNamespace>
     <EnableHarmony>true</EnableHarmony>
+    <Version>1.3.1</Version>
+    <LangVersion>latest</LangVersion>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
   </PropertyGroup>
-
   <ItemGroup>
     <PackageReference Include="Pathoschild.Stardew.ModBuildConfig" />
-    <PackageReference Include="Pathoschild.Stardew.ModTranslationClassBuilder" />
   </ItemGroup>
 </Project>

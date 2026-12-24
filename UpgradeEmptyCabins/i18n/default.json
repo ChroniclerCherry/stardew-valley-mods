@@ -1,4 +1,4 @@
-﻿{
+{
     /*********
     ** In-game text
     *********/
@@ -7,5 +7,15 @@
     "robin.hu2_materials": "Nursery upgrade: 65,000g and 100 pieces of hardwood",
     "robin.hu3_materials": "Cellar upgrade: 100,000g",
     "robin.busy": "Robin is currently working on another building. Come back later.",
-    "menu.cancel_option": "Nevermind."
+    "menu.cancel_option": "Nevermind.",
+
+    /*********
+    ** Additional text for timed upgrades
+    *********/
+    "robin.hostOnly": "Only the host can order cabin upgrades.",
+    "robin.alreadyUpgrading": "Robin is already upgrading {{cabin}} ({{days}} day(s) left). Come back when that is done.",
+    "hud.upgradeDone": "Robin finished upgrading {{cabin}} to level {{level}}.",
+    "hud.waitingOwner": "The upgrade of {{cabin}} is ready, but its owner is online. It will finish when they are offline.",
+    "hud.cancelled": "The upgrade of {{cabin}} was cancelled. The money and materials were returned.",
+    "list.upgrading": "upgrading to level {{level}}, {{days}} day(s) left."
 }
